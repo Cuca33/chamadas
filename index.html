@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chamadas e Locuções — ouça as vozes</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%99%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Aberturas de show, comerciais, chamadas de festa, vinhetas para DJ e locuções off. Ouça as demos e encomende a sua pelo WhatsApp.">
+<style>
+:root { --fundo:#050510; --cartao:#0e0e1c; --borda:#ffffff14; --texto:#fff;
+        --suave:#ffffff99; --ténue:#ffffff55; --roxo:#8b5cf6; --rosa:#d946ef; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:var(--fundo); color:var(--texto); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+.envolve { max-width:1100px; margin:0 auto; padding:0 20px; }
+header { padding:64px 0 36px; text-align:center; }
+.selo { display:inline-flex; gap:8px; align-items:center; background:#ffffff0d; border:1px solid var(--borda);
+        border-radius:999px; padding:8px 16px; font-size:14px; color:var(--rosa); font-weight:600; margin-bottom:20px; }
+h1 { font-size:clamp(32px,6vw,52px); font-weight:800; letter-spacing:-.02em; }
+h1 span { background:linear-gradient(90deg,var(--roxo),var(--rosa)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+header p { color:var(--suave); margin-top:12px; }
+.filtros { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:28px 0 34px; }
+.f { background:#ffffff0d; border:1px solid var(--borda); color:var(--suave); border-radius:999px;
+     padding:8px 16px; font-size:13px; font-weight:600; cursor:pointer; }
+.f:hover { color:#fff; }
+.f.on { background:#fff; color:#000; border-color:#fff; }
+.separador { width:1px; background:var(--borda); margin:4px 6px; }
+.grelha { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:20px; padding-bottom:40px; }
+.cartao { background:var(--cartao); border:1px solid var(--borda); border-radius:22px; padding:22px; }
+.topo { display:flex; justify-content:space-between; gap:16px; align-items:flex-start; }
+.etiqueta { display:inline-block; background:linear-gradient(90deg,var(--roxo),var(--rosa)); color:#fff;
+            font-size:11px; font-weight:700; padding:4px 12px; border-radius:999px; margin-bottom:8px; }
+.cartao h3 { font-size:18px; }
+.voz { font-size:12px; color:var(--ténue); margin-top:4px; }
+.masc { color:#60a5fa; } .fem { color:#f472b6; }
+.play { flex:0 0 auto; width:48px; height:48px; border:0; border-radius:50%; cursor:pointer; color:#fff;
+        background:linear-gradient(135deg,var(--roxo),var(--rosa)); display:grid; place-items:center; }
+.play:hover { transform:scale(1.08); }
+.barra { height:8px; background:#ffffff1a; border-radius:999px; margin:16px 0 6px; cursor:pointer; overflow:hidden; }
+.barra span { display:block; height:100%; width:0; background:linear-gradient(90deg,var(--roxo),var(--rosa)); }
+.tempos { display:flex; justify-content:space-between; font-size:12px; color:var(--ténue); }
+.texto { font-size:14px; color:var(--ténue); font-style:italic; border-left:2px solid var(--borda);
+         padding-left:14px; margin:14px 0; }
+.baixar { font-size:12px; color:var(--ténue); text-decoration:none; }
+.baixar:hover { color:#fff; }
+.vazio { text-align:center; color:var(--ténue); padding:40px 0; }
+footer { border-top:1px solid var(--borda); padding:32px 0 60px; text-align:center; color:var(--ténue); font-size:14px; }
+.zap { position:fixed; right:20px; bottom:20px; width:58px; height:58px; border-radius:50%; background:#25d366;
+       display:grid; place-items:center; box-shadow:0 8px 24px #0008; }
+.cta { display:inline-block; margin-top:22px; background:linear-gradient(90deg,var(--roxo),var(--rosa));
+       color:#fff; text-decoration:none; font-weight:700; padding:14px 28px; border-radius:999px; }
+@media (prefers-reduced-motion:no-preference) { .play { transition:transform .15s; } .barra span { transition:width .1s linear; } }
+</style>
+</head>
+<body>
+<div class="envolve">
+  <header>
+    <div class="selo">🎙️ Ouça as vozes</div>
+    <h1>Chamadas e <span>locuções</span></h1>
+    <p>Aberturas de show, comerciais, chamadas de festa, vinhetas e offs.</p>
+    <a class="cta" href="https://wa.me/5571984030816?text=Olá!%20Vim%20pelo%20site%20e%20quero%20encomendar%20uma%20chamada." target="_blank" rel="noopener">Garanta sua chamada agora</a>
+  </header>
+
+  <nav class="filtros" aria-label="Filtros">
+    <button class="f on" data-tipo="estilo" data-valor="todos">Todas</button>
+    <button class="f" data-tipo="estilo" data-valor="festa">Chamada de festa</button>
+<button class="f" data-tipo="estilo" data-valor="sertanejo">Sertanejo</button>
+<button class="f" data-tipo="estilo" data-valor="institucional">Institucional</button>
+    <div class="separador" aria-hidden="true"></div>
+    <button class="f on" data-tipo="genero" data-valor="todos">Todas as vozes</button>
+    <button class="f" data-tipo="genero" data-valor="M">♂ Masculina</button>
+    <button class="f" data-tipo="genero" data-valor="F">♀ Feminina</button>
+  </nav>
+
+  <main class="grelha">
+    <article class="cartao" data-estilo="festa" data-genero="M">
+      <div class="topo">
+        <div class="info">
+          <span class="etiqueta">Chamada de festa</span>
+          <h3>Halloween Pop Fantasy</h3>
+          <p class="voz"><span class="masc">♂ Ricardo</span> — Enérgica e rápida — chamadas de festa</p>
+        </div>
+        <button class="play" aria-label="Ouvir Halloween Pop Fantasy">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+        </button>
+      </div>
+      <div class="barra" role="progressbar" aria-label="Posição da faixa" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><span></span></div>
+      <div class="tempos"><span class="agora">0:00</span><span class="total">0:00</span></div>
+      <p class="texto">&ldquo;Atenção! Sexta-feira, treze! Chega a noite mais assustadora do ano! Halloween Pop Fantasy! O terror vai tomar conta da pista, com três ambientes musicais e a melhor estrutura da cidade! Venha fantasiado e concorra a prêmios a noite inteira! Ingressos no primeiro lote, com valores promocionais. Halloween Pop Fantasy! Sexta-feira, treze! Garanta já o seu, porque é por tempo limitado!&rdquo;</p>
+      <a class="baixar" href="demos/halloween.mp3" download>&darr; Baixar MP3</a>
+      <audio preload="metadata" src="demos/halloween.mp3"></audio>
+    </article>
+    <article class="cartao" data-estilo="sertanejo" data-genero="M">
+      <div class="topo">
+        <div class="info">
+          <span class="etiqueta">Sertanejo</span>
+          <h3>Sertanejos Fest</h3>
+          <p class="voz"><span class="masc">♂ Marcelo</span> — Grave e imponente — comerciais</p>
+        </div>
+        <button class="play" aria-label="Ouvir Sertanejos Fest">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+        </button>
+      </div>
+      <div class="barra" role="progressbar" aria-label="Posição da faixa" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><span></span></div>
+      <div class="tempos"><span class="agora">0:00</span><span class="total">0:00</span></div>
+      <p class="texto">&ldquo;É isso mesmo que você ouviu! Sábado tem Sertanejos Fest! O melhor do sertanejo raiz e universitário, num só palco! São mais de seis horas de música ao vivo, com open bar liberado até a meia-noite! Traga a galera, chame os amigos, e venha curtir! Sertanejos Fest! Sábado! Não fique de fora!&rdquo;</p>
+      <a class="baixar" href="demos/sertanejos.mp3" download>&darr; Baixar MP3</a>
+      <audio preload="metadata" src="demos/sertanejos.mp3"></audio>
+    </article>
+    <article class="cartao" data-estilo="festa" data-genero="M">
+      <div class="topo">
+        <div class="info">
+          <span class="etiqueta">Chamada de festa</span>
+          <h3>Abertura de Show</h3>
+          <p class="voz"><span class="masc">♂ Barão</span> — Muito grave — abertura de show</p>
+        </div>
+        <button class="play" aria-label="Ouvir Abertura de Show">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+        </button>
+      </div>
+      <div class="barra" role="progressbar" aria-label="Posição da faixa" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><span></span></div>
+      <div class="tempos"><span class="agora">0:00</span><span class="total">0:00</span></div>
+      <p class="texto">&ldquo;Senhoras e senhores! Chegou o momento que todos esperavam! A casa está lotada, a energia está no ar, e a contagem regressiva já começou! Preparem os celulares, levantem as mãos, e façam barulho para receber, no palco principal, a atração mais esperada da noite! É agora! Bem-vindos ao show!&rdquo;</p>
+      <a class="baixar" href="demos/abertura.mp3" download>&darr; Baixar MP3</a>
+      <audio preload="metadata" src="demos/abertura.mp3"></audio>
+    </article>
+    <article class="cartao" data-estilo="institucional" data-genero="F">
+      <div class="topo">
+        <div class="info">
+          <span class="etiqueta">Institucional</span>
+          <h3>Promoção de Varejo</h3>
+          <p class="voz"><span class="fem">♀ Fernanda</span> — Feminina jovem — varejo e promoções</p>
+        </div>
+        <button class="play" aria-label="Ouvir Promoção de Varejo">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+        </button>
+      </div>
+      <div class="barra" role="progressbar" aria-label="Posição da faixa" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><span></span></div>
+      <div class="tempos"><span class="agora">0:00</span><span class="total">0:00</span></div>
+      <p class="texto">&ldquo;Aproveite! Só esta semana, tudo com até setenta por cento de desconto! São milhares de ofertas em todos os departamentos, com parcelamento em até dez vezes sem juros no cartão! Móveis, eletrodomésticos, celulares e muito mais, com condições que você não vai encontrar em nenhum outro lugar! E tem mais: nas compras acima de quinhentos reais, o frete é por nossa conta! Corra para a nossa loja, porque é só até domingo! Promoção imperdível, só esta semana!&rdquo;</p>
+      <a class="baixar" href="demos/promocao.mp3" download>&darr; Baixar MP3</a>
+      <audio preload="metadata" src="demos/promocao.mp3"></audio>
+    </article>
+    <article class="cartao" data-estilo="institucional" data-genero="F">
+      <div class="topo">
+        <div class="info">
+          <span class="etiqueta">Institucional</span>
+          <h3>Institucional</h3>
+          <p class="voz"><span class="fem">♀ Patrícia</span> — Feminina madura — institucional</p>
+        </div>
+        <button class="play" aria-label="Ouvir Institucional">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+        </button>
+      </div>
+      <div class="barra" role="progressbar" aria-label="Posição da faixa" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><span></span></div>
+      <div class="tempos"><span class="agora">0:00</span><span class="total">0:00</span></div>
+      <p class="texto">&ldquo;Há mais de vinte anos, cuidamos de você e da sua família. Com atendimento humano, profissionais qualificados e a tecnologia mais moderna à sua disposição. São mais de cinquenta mil pacientes atendidos, e uma equipe que trata cada pessoa como única. Porque para nós, cuidar vai muito além da consulta. Agende seu horário pelo nosso site ou pelo telefone. Sua saúde merece esse cuidado.&rdquo;</p>
+      <a class="baixar" href="demos/institucional.mp3" download>&darr; Baixar MP3</a>
+      <audio preload="metadata" src="demos/institucional.mp3"></audio>
+    </article>
+    <article class="cartao" data-estilo="festa" data-genero="M">
+      <div class="topo">
+        <div class="info">
+          <span class="etiqueta">Chamada de festa</span>
+          <h3>Vinheta para DJ</h3>
+          <p class="voz"><span class="masc">♂ Eduardo</span> — Calma e clara — institucional</p>
+        </div>
+        <button class="play" aria-label="Ouvir Vinheta para DJ">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+        </button>
+      </div>
+      <div class="barra" role="progressbar" aria-label="Posição da faixa" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><span></span></div>
+      <div class="tempos"><span class="agora">0:00</span><span class="total">0:00</span></div>
+      <p class="texto">&ldquo;Você está ouvindo a batida que não para! O melhor som da cidade, direto da pista para os seus ouvidos! É o comando dos hits, é o som que move a galera! Segura essa, que agora vai esquentar!&rdquo;</p>
+      <a class="baixar" href="demos/vinheta.mp3" download>&darr; Baixar MP3</a>
+      <audio preload="metadata" src="demos/vinheta.mp3"></audio>
+    </article>
+  </main>
+  <p class="vazio" hidden>Nenhuma demo com esse filtro.</p>
+
+  <footer>
+    Locuções produzidas com voz sintética. &middot;
+    <a href="https://wa.me/5571984030816" style="color:inherit">WhatsApp 71 98403-0816</a>
+  </footer>
+</div>
+
+<a class="zap" href="https://wa.me/5571984030816?text=Olá!%20Vim%20pelo%20site%20e%20quero%20encomendar%20uma%20chamada." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" width="30" height="30" fill="#fff"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3a8.2 8.2 0 1 1 7.2 3.9z"/></svg>
+</a>
+
+<script>
+(function () {
+  var estilo = 'todos', genero = 'todos', aTocar = null;
+  var cartoes = [].slice.call(document.querySelectorAll('.cartao'));
+  var vazio = document.querySelector('.vazio');
+
+  function mmss(s) {
+    if (!isFinite(s)) return '0:00';
+    var m = Math.floor(s / 60), r = Math.floor(s % 60);
+    return m + ':' + (r < 10 ? '0' : '') + r;
+  }
+
+  function aplicarFiltros() {
+    var visiveis = 0;
+    cartoes.forEach(function (c) {
+      var ok = (estilo === 'todos' || c.dataset.estilo === estilo) &&
+               (genero === 'todos' || c.dataset.genero === genero);
+      c.hidden = !ok;
+      if (ok) visiveis++;
+    });
+    vazio.hidden = visiveis > 0;
+  }
+
+  document.querySelectorAll('.f').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var tipo = b.dataset.tipo;
+      if (tipo === 'estilo') estilo = b.dataset.valor; else genero = b.dataset.valor;
+      document.querySelectorAll('.f[data-tipo="' + tipo + '"]').forEach(function (o) {
+        o.classList.toggle('on', o === b);
+      });
+      aplicarFiltros();
+    });
+  });
+
+  cartoes.forEach(function (c) {
+    var audio = c.querySelector('audio'), botao = c.querySelector('.play');
+    var barra = c.querySelector('.barra'), preenche = barra.querySelector('span');
+    var agora = c.querySelector('.agora'), total = c.querySelector('.total');
+    var ICONE_PLAY = '<svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>';
+    var ICONE_PAUSA = '<svg viewBox="0 0 24 24" width="20" height="20"><path d="M6 5h4v14H6zM14 5h4v14h-4z" fill="currentColor"/></svg>';
+
+    audio.addEventListener('loadedmetadata', function () { total.textContent = mmss(audio.duration); });
+    audio.addEventListener('timeupdate', function () {
+      agora.textContent = mmss(audio.currentTime);
+      if (isFinite(audio.duration)) {
+        var p = (audio.currentTime / audio.duration) * 100;
+        preenche.style.width = p + '%';
+        barra.setAttribute('aria-valuenow', Math.round(p));
+      }
+    });
+    audio.addEventListener('ended', function () {
+      preenche.style.width = '0%'; botao.innerHTML = ICONE_PLAY; aTocar = null;
+    });
+
+    botao.addEventListener('click', function () {
+      if (audio.paused) {
+        if (aTocar && aTocar !== audio) {                 // só uma de cada vez
+          aTocar.pause(); aTocar.currentTime = 0;
+          var outro = aTocar.closest('.cartao');
+          outro.querySelector('.play').innerHTML = ICONE_PLAY;
+          outro.querySelector('.barra span').style.width = '0%';
+        }
+        audio.play(); aTocar = audio;
+        botao.innerHTML = ICONE_PAUSA;
+        botao.setAttribute('aria-label', 'Pausar');
+      } else {
+        audio.pause(); aTocar = null;
+        botao.innerHTML = ICONE_PLAY;
+        botao.setAttribute('aria-label', 'Ouvir');
+      }
+    });
+
+    barra.addEventListener('click', function (e) {
+      if (!isFinite(audio.duration)) return;
+      var r = barra.getBoundingClientRect();
+      audio.currentTime = ((e.clientX - r.left) / r.width) * audio.duration;
+    });
+  });
+})();
+</script>
+</body>
+</html>
